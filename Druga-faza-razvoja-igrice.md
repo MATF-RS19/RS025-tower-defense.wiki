@@ -9,6 +9,7 @@
 * napraviti vise vrsta neprijatelja
 * dodati jos kula koje ce gadjati neprijatelje koji lete
 * napraviti mapu
+* dodati zvuk
 
 ## Screenshot
 ![](https://github.com/MATF-RS19/RS025-tower-defense/blob/master/Screenshots/screenshot_6.png)
