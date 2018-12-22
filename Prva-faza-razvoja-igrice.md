@@ -7,6 +7,8 @@
 ## Planovi za dalji rad:
 * napraviti prodavnicu
 * dodati novac i cenu svake kule
+* putanja neprijatelja da se cita iz fajla
+* mogucnost kreiranja talasa neprijatelja
 * napraviti jos neku vrstu kule
 
 ## Screenshot
