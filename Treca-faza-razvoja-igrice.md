@@ -9,4 +9,4 @@
 * napraviti jos vise talasa neprijatelja
 
 ## Screenshot
-![](https://github.com/MATF-RS19/RS025-tower-defense/blob/master/Screenshots/screenshot_7.png)
+![](https://github.com/MATF-RS19/RS025-tower-defense/blob/master/Screenshots/screenshot_8.png)
