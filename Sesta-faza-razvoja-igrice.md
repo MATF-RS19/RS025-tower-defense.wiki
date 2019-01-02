@@ -1,10 +1,7 @@
 ## Uradjeno:
 * napravljena jos 2 nivoa sa drugacijom mapom
 * dodat prozor Game over
-
-## Planovi za dalji rad:
-* dodati about prozor u kom ce se nalaziti informacije o svakom neprijatelju i kuli
-* prilagoditi napade i pocetni novac
+* dodat about prozor u kom se nalaze informacije o svakom neprijatelju i kuli
 
 ## Screenshots
 
